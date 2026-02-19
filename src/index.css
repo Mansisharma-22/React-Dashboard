@@ -1,0 +1,16 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+
+/* Fix for Globe.gl canvas */
+.globe-canvas {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Ensure dark mode works properly */
+.dark .globe-canvas {
+  background: transparent !important;
+}
